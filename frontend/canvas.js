@@ -70,7 +70,7 @@ canvas.addEventListener("mouseleave", () => {
   drawing = false;
 });
 
-const socket = io("http://localhost:3000");
+const socket = io("https://draw-canvas-r4yi.onrender.com");
 
 const username = prompt("Enter your username:");
 socket.emit("setUsername", username);

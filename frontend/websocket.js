@@ -1,7 +1,7 @@
 
 import { renderStroke, clearCanvas } from "./canvas.js";
 
-const socket = io("http://localhost:3000");
+const socket = io("https://draw-canvas-r4yi.onrender.com");
 
 let roomId = "global-room"; 
 
